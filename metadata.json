@@ -1,0 +1,8 @@
+{
+  "name": "Mindova",
+  "description": "A gamified productivity platform to focus, achieve, and grow with AI assistance and group study sessions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
